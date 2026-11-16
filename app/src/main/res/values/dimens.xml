@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="screen_padding">16dp</dimen>
+    <dimen name="card_padding">20dp</dimen>
+    <dimen name="corner_card">16dp</dimen>
+    <dimen name="corner_card_large">24dp</dimen>
+    <dimen name="min_touch_target">48dp</dimen>
+</resources>

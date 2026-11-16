@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorBackground">#0F0F13</color>
+    <color name="colorSurface">#1A1A1E</color>
+    <color name="colorSurfaceVariant">#25252B</color>
+    <color name="colorOnSurface">#E0E0E0</color>
+    <color name="colorOnSurfaceVariant">#A0A0A8</color>
+    <color name="colorOutline">#3A3A40</color>
+    <color name="colorOutlineVariant">#2A2A30</color>
+
+    <color name="white_20">#33FFFFFF</color>
+    <color name="white_14">#24FFFFFF</color>
+</resources>
